@@ -1,5 +1,7 @@
 # skogai-events
 
+> **Moved.** This plugin now lives in [skogai/cli](https://github.com/skogai/cli) at `plugins/skogai-events/` (since 2026-12-12, history kept). Develop it there; this repo is no longer updated.
+
 A Claude Code plugin for acting upon hook events. Each event we act upon has its own script, every action is logged, and the status line shows the event being acted upon. What it does and why is in [FEATURES.md](FEATURES.md):
 
 - **Event log:** one JSON row per event we act upon in `.skogai/logs/event.jsonl` at the git root.

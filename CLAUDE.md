@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+> **Moved.** This plugin now lives in [skogai/cli](https://github.com/skogai/cli) at `plugins/skogai-events/` (since 2026-12-12, history kept). Develop it there; this repo is no longer updated.
+
 Claude Code plugin `skogai-events`: one script per hook event, each logging a JSON row. It was `plugins/skogai-core` in skogai2/marketplace until 0.11.1; that copy stays there for its current users and is not developed further. The marketplace lists this repo as an external plugin. Where it is heading: workorder 0001 in skogai2/marketplace (`.skogai/workorders/0001-skogai-events.md`).
 
 - @FEATURES.md
